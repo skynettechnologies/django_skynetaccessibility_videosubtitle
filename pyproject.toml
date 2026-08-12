@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "django-skynetaccessibility-videosubtitle"
+version = "1.0.0"
+description = "Skynet Accessibility Video Subtitle plugin for Django - AI-generated video subtitle widget, analytics dashboard and plan management."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "Proprietary" }
+authors = [
+    { name = "Skynet Technologies USA LLC" }
+]
+keywords = ["django", "accessibility", "video-subtitle", "aioa", "skynet"]
+classifiers = [
+    "Framework :: Django",
+    "Framework :: Django :: 3.2",
+    "Framework :: Django :: 4.0",
+    "Framework :: Django :: 4.1",
+    "Framework :: Django :: 4.2",
+    "Programming Language :: Python :: 3",
+    "Environment :: Web Environment",
+]
+dependencies = [
+    "Django>=3.2",
+    "requests>=2.25.0",
+]
+
+[project.urls]
+Homepage = "https://www.skynettechnologies.com"
+
+[tool.setuptools.packages.find]
+include = ["skynet_video_subtitle*"]
+
+[tool.setuptools.package-data]
+skynet_video_subtitle = [
+    "templates/skynet_video_subtitle/*.html",
+    "static/skynet_video_subtitle/css/*.css",
+    "static/skynet_video_subtitle/js/*.js",
+]

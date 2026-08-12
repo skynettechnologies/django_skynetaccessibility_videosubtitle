@@ -1,0 +1,82 @@
+<style>
+    .skynet-vs-launcher-tile {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        background: #FFFFFF;
+        border: 1px solid #ECEAF7;
+        border-radius: 16px;
+        padding: 1.1rem 1.25rem;
+        text-decoration: none;
+        color: #20223B;
+        transition: transform 0.15s, box-shadow 0.15s;
+        max-width: 420px;
+    }
+    .skynet-vs-launcher-tile:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(32, 34, 59, 0.10);
+        color: #20223B;
+    }
+    .skynet-vs-launcher-tile .skynet-vs-launcher-icon {
+        width: 48px;
+        height: 48px;
+        min-width: 48px;
+        border-radius: 12px;
+        background: #F1EEFF;
+        color: #420083;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 22px;
+    }
+    .skynet-vs-launcher-tile .skynet-vs-launcher-title {
+        font-weight: 700;
+        font-size: 1rem;
+        color: #420083;
+        margin-bottom: 2px;
+    }
+    .skynet-vs-launcher-tile .skynet-vs-launcher-desc {
+        font-size: 0.85rem;
+        color: #8A8DA6;
+        margin: 0;
+    }
+    .skynet-vs-launcher-tile .skynet-vs-launcher-arrow {
+        margin-left: auto;
+        color: #8A8DA6;
+    }
+
+    .skynet-vs-launcher-link {
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+        text-decoration: none;
+        color: #20223B;
+        padding: 0.5rem 0.75rem;
+        border-radius: 8px;
+    }
+    .skynet-vs-launcher-link:hover {
+        background: #F1EEFF;
+        color: #420083;
+    }
+    .skynet-vs-launcher-link .skynet-vs-launcher-icon-sm {
+        color: #420083;
+        width: 1.1em;
+        text-align: center;
+    }
+</style>
+
+{% if style == "link" %}
+<a class="skynet-vs-launcher-link" href="{{ url }}">
+    <span class="skynet-vs-launcher-icon-sm">&#9210;</span>
+    <span>SkynetAccessibility Video-Subtitle</span>
+</a>
+{% else %}
+<a class="skynet-vs-launcher-tile" href="{{ url }}">
+    <span class="skynet-vs-launcher-icon">&#9210;</span>
+    <span>
+        <div class="skynet-vs-launcher-title">SkynetAccessibility Video-Subtitle</div>
+        <p class="skynet-vs-launcher-desc">Open the video subtitle analytics dashboard</p>
+    </span>
+    <span class="skynet-vs-launcher-arrow">&#8250;</span>
+</a>
+{% endif %}
