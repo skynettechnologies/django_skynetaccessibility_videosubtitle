@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "django-skynetaccessibility-videosubtitle"
-version = "1.0.0"
-description = "Skynet Accessibility Video Subtitle plugin for Django - AI-generated video subtitle widget, analytics dashboard and plan management."
+version = "1.1.0"
+description = "Publish Captioned Video Content with AI-Powered Subtitles"
 readme = "README.md"
 requires-python = ">=3.8"
 license = { text = "Proprietary" }
@@ -19,12 +19,16 @@ classifiers = [
     "Framework :: Django :: 4.0",
     "Framework :: Django :: 4.1",
     "Framework :: Django :: 4.2",
+    "Framework :: Django :: 5.0",
+    "Framework :: Django :: 5.1",
+    "Framework :: Django :: 5.2",
+    "Framework :: Django :: 6.0",
+    "Framework :: Django :: 6.1",
     "Programming Language :: Python :: 3",
     "Environment :: Web Environment",
 ]
 dependencies = [
     "Django>=3.2",
-    "requests>=2.25.0",
 ]
 
 [project.urls]

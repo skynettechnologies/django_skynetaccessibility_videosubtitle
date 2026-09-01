@@ -79,7 +79,7 @@ python manage.py migrate skynet_video_subtitle
 python manage.py collectstatic
 ```
 
-### 4. Run migrations and collect static files
+### 4. Run the development server
 
 ```sh
 python manage.py runserver
@@ -136,11 +136,11 @@ Alternatively, you can send an email to our support team: [hello@skynettechnolog
 
 #### **[Accessibility Agency Partnership](https://www.skynettechnologies.com/agency-partners)**
 
-Partner with us as an agency to provide comprehensive SANITY ADA, EAA, WCAG accessibility solutions to clients. Get access to exclusive resources, training, and support to implement and manage accessibility features effectively.
+Partner with us as an agency to provide comprehensive ADA, EAA, WCAG accessibility solutions to clients. Get access to exclusive resources, training, and support to implement and manage accessibility features effectively.
 
 #### **[Accessibility Affiliate Partnership](https://www.skynettechnologies.com/affiliate-partner)**
 
-Sign up for our affiliate program and earn commissions by promoting accessibility SANITY plugin. Share our widget with your network and help businesses improve their website accessibility while generating revenue.
+Sign up for our affiliate program and earn commissions by promoting our accessibility plugin. Share our widget with your network and help businesses improve their website accessibility while generating revenue.
 
 For more details, explore **[Accessibility Partnership Opportunities Page](https://www.skynettechnologies.com/partner-program)**.
 

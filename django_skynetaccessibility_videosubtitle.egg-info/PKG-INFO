@@ -1,7 +1,7 @@
 Metadata-Version: 2.4
 Name: django-skynetaccessibility-videosubtitle
-Version: 1.0.0
-Summary: Skynet Accessibility Video Subtitle plugin for Django - AI-generated video subtitle widget, analytics dashboard and plan management.
+Version: 1.1.0
+Summary: Publish Captioned Video Content with AI-Powered Subtitles
 Author: Skynet Technologies USA LLC
 License: Proprietary
 Project-URL: Homepage, https://www.skynettechnologies.com
@@ -11,12 +11,16 @@ Classifier: Framework :: Django :: 3.2
 Classifier: Framework :: Django :: 4.0
 Classifier: Framework :: Django :: 4.1
 Classifier: Framework :: Django :: 4.2
+Classifier: Framework :: Django :: 5.0
+Classifier: Framework :: Django :: 5.1
+Classifier: Framework :: Django :: 5.2
+Classifier: Framework :: Django :: 6.0
+Classifier: Framework :: Django :: 6.1
 Classifier: Programming Language :: Python :: 3
 Classifier: Environment :: Web Environment
 Requires-Python: >=3.8
 Description-Content-Type: text/markdown
 Requires-Dist: Django>=3.2
-Requires-Dist: requests>=2.25.0
 
 # SkynetAccessibility Video Subtitle — Django
 
@@ -99,7 +103,7 @@ python manage.py migrate skynet_video_subtitle
 python manage.py collectstatic
 ```
 
-### 4. Run migrations and collect static files
+### 4. Run the development server
 
 ```sh
 python manage.py runserver
@@ -156,11 +160,11 @@ Alternatively, you can send an email to our support team: [hello@skynettechnolog
 
 #### **[Accessibility Agency Partnership](https://www.skynettechnologies.com/agency-partners)**
 
-Partner with us as an agency to provide comprehensive SANITY ADA, EAA, WCAG accessibility solutions to clients. Get access to exclusive resources, training, and support to implement and manage accessibility features effectively.
+Partner with us as an agency to provide comprehensive ADA, EAA, WCAG accessibility solutions to clients. Get access to exclusive resources, training, and support to implement and manage accessibility features effectively.
 
 #### **[Accessibility Affiliate Partnership](https://www.skynettechnologies.com/affiliate-partner)**
 
-Sign up for our affiliate program and earn commissions by promoting accessibility SANITY plugin. Share our widget with your network and help businesses improve their website accessibility while generating revenue.
+Sign up for our affiliate program and earn commissions by promoting our accessibility plugin. Share our widget with your network and help businesses improve their website accessibility while generating revenue.
 
 For more details, explore **[Accessibility Partnership Opportunities Page](https://www.skynettechnologies.com/partner-program)**.
 

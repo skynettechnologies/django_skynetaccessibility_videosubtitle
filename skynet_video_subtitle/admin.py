@@ -4,14 +4,11 @@ from django.urls import reverse
 
 from .models import VideoSubtitleLauncher
 
-# NOTE: SkynetVideoSubtitleRegistration (the per-domain registration/token
-# record) is intentionally NOT registered with the admin site. Registration
-# still happens automatically server-side (see services.ensure_domain_registered,
-# called from VideoSubtitleDashboardView.get), it's just never surfaced as its
-# own admin option - matching the Odoo reference, where the domain/token
-# bookkeeping is stored in ir.config_parameter and is never exposed as a
-# Settings/menu item either. Only the single "SkynetAccessibility
-# Video-Subtitle" launcher below appears in the admin index.
+# Phase 2: registration is no longer tracked server-side at all (see
+# models.py / views.py) - there is no per-domain registration record to
+# deliberately keep out of the admin anymore. Only the single
+# "SkynetAccessibility Video-Subtitle" launcher below appears in the admin
+# index, same as before.
 
 
 @admin.register(VideoSubtitleLauncher)

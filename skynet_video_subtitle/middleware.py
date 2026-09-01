@@ -4,7 +4,7 @@ HTML page, matching the "Script Inject" requirement from
 API_And_Platform_Development_Video_Subtitle.docx:
 
     <script id='aioa-adavs' defer
-        src='https://devada.skynettechnologies.com/accessibility/js/video-subtitle/video-subtitle-widget.js'>
+        src='https://www.skynettechnologies.com/accessibility/js/video-subtitle/video-subtitle-widget.js'>
     </script>
 
 This follows the same response-rewriting approach used for the other Skynet
